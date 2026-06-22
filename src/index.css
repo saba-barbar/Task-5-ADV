@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: Inter;
+}
+.margins{
+    margin-left: 24px ;
+    margin-right:24px ;
+}
+:root{
+    --mainColor:#272D38;
+    --colorr:#8EADD5;
+    --mainPadding:164px;
+    --resPadding:300px;
+    --space:90px;
+}
+
+.navbar-collapse{
+    flex-grow: 0;
+}
+.mainColor{
+    color: var(--mainColor);
+}
+.space{
+    margin-top: var(--space);
+}
+.build{
+    height: calc(100vh - 58px);
+}
+h1{
+    font-size: 64px;
+}
+.colo{
+    color: rgba(102, 112, 133, 1);
+}
+.colorr{
+    background-color: var(--colorr) !important;
+}
+.logos{
+    background-color: rgba(246, 246, 246, 1);
+}
+
+h2{
+    font-size: 48px;
+}
+
+.shad {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 0;
+    height: 0;
+}
+
+.shad::before {
+    content: "";
+    position: absolute;
+
+    width: 679px;
+    height: 679px;
+    left: -340px;
+    top: -340px;
+
+    border-radius: 50%;
+    background: #86a4ca3d;
+    filter: blur(120px);
+}
+.shad2{
+    width: 340px;
+    height: 340px; 
+    border-radius: 50% 0 0 50%;
+    transform: translate(60%,-50%) !important;
+    background: linear-gradient(to right,#7c99bf2d);
+    box-shadow: -20px 0px 306px 60px rgba(120, 149, 187, 0.3);
+}
+.hid{
+    overflow: hidden;
+}
+@media (max-width:1200px) {
+    .rotate-90{
+        transform: rotate(90deg);
+    }
+    .vector{
+        width:20%;
+    }
+    .carousel-indicators .active{
+        opacity:0.5 ;
+    }
+    .carousel-indicators .active1{
+        opacity: 1;
+    }
+    .space{
+        margin-top: var(--space);
+    }
+}
+@media (max-width:992px){
+    .med{
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    h1{
+        font-size: 44px;
+    }
+    p{
+        font-size: 14px;
+    }
+}
+@media (min-width:992px) {
+    .mainPadding{
+    padding-left: var(--mainPadding) !important;
+    padding-right: var(--mainPadding) !important;
+    }
+    .margins{
+    margin-left: 0px ;
+    margin-top:0px ;
+}
+    .wid{
+        width: 50%;
+    }
+    .space{
+        margin-top: 136px;
+    }
+}
